@@ -1,15 +1,14 @@
 title: Author Template
 
 author:
-  name: Ernest Hemingway
-  email: hemingway@example.com
+  name: Sofía Mujica Fischer 
+  email: sofiamujicafischer@gmail.com
 
 description: >-
-  There is nothing to writing. All you do is sit down at a typewriter and bleed.
+  Writing writing writing 
 baseurl: "/author"
 url: "https://easachs.github.io"
-twitter_username: DailyHemingway
-instagram_username: earnest.hemingway
+instagram_username: sofiamujicafischer
 
 # Build settings
 theme: minima
