@@ -8,7 +8,7 @@ permalink: /about
   <div class="bio">
     <img src="{{ site.baseurl }}/assets/images/about/headshot.jpg" class="headshot" alt="Ernest Hemingway">
 
-    <p>I was born in Oak Park, Illinois, in 1899, a town of broad lawns and narrow minds. I learned early to listen more than I spoke, to write what I knew, and to cut the fat off every sentence. I never wrote to please people. I wrote to tell the truth the best I could.</p>
+    <p>I was born in Santiago, Chile and grew up in London, England. Add Brazilian and German roots, as well as my time studying in East Asia, and my life is layered with different cultures, values and languages. I learned early to listen more than I spoke, to write what I knew, and to cut the fat off every sentence. I never wrote to please people. I wrote to tell the truth the best I could.</p>
 
     <p>I served as an ambulance driver in the Great War, lived in Paris among the lost generation, and found stories in bullfights, bars, battlefields, and boats. I fished the Gulf Stream, ran with the bulls in Pamplona, and hunted lions in East Africa. I wrote about all of it, but never everything.</p>
 
